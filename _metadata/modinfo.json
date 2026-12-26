@@ -19,7 +19,9 @@
         "Wagon"
     ],
 	"dependencies": [
-		"5837578"
+		"5837578",
+		"5732944",
+		"6426464"
     ],
     "url": "https://modwerkstatt.com/downloads/tpf3/rlmms-rlmmso-56-kbs-kls-442"
 }

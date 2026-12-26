@@ -12,6 +12,32 @@
                 "url": "https://modwerkstatt.com/downloads/tpf3/basismod"
             },
             "optional": false
+        },
+		{
+            "loadBefore": true,
+            "mod": {
+                "modId": "mw_cargo_load",
+                "revisionMin": 1,
+                "revisionMax": -1
+            },
+            "modInfo": {
+                "displayName": "ModWerkstatt Cargo Load",
+                "url": "https://modwerkstatt.com/downloads/tpf3/cargo-load"
+            },
+            "optional": false
+        },
+		{
+            "mod": {
+                "modId": "mcmw_cont_asset",
+                "revisionMin": 1,
+                "revisionMax": -1
+            },
+            "modInfo": {
+                "displayName": "Cargo - Baseset",
+                 "url": "https://mod.io/g/transportfever3/m/frachtarten-basisset#description"
+            },
+            "loadBefore": true,
+            "optional": false
         }
     ],
     "incompatibilities": null,
