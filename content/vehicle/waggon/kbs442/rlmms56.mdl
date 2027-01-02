@@ -1,12 +1,12 @@
 function data()
 return { 
 		boundingInfo = { 
-			bbMax = { 6.87534999847412109375, 1.55439341068267822265625, 3.96916103363037109375, },
-			bbMin = { -6.8014202117919921875, -1.55439341068267822265625, -1.40613186359405517578125, },
+			bbMax = { 6.87535, 1.55439, 3.96916, },
+			bbMin = { -6.80142, -1.55439, -1.40613, },
 		},
 		collider = { 
 			params = { 
-				halfExtents = { 4.76615810394287109375, 1.55439341068267822265625, 2.687646389007568359375, },
+				halfExtents = { 4.76616, 1.55439, 2.68765, },
 			},
 			transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, },
 			type = "BOX",
@@ -37,13 +37,13 @@ return {
 							materials = { "mw_basis::/vehicle/waggon/mw_basis/mat/dg_ba_645.mtl", },
 							mesh = "mw_basis::/vehicle/waggon/mw_basis/msh/wheel_920mm_lod0.msh",
 							name = "a1",
-							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -4, 0, 0.4691959917545318603515625, 1, },
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -4, 0, 0.469196, 1, },
 						},
 						{ 
 							materials = { "mw_basis::/vehicle/waggon/mw_basis/mat/dg_ba_645.mtl", },
 							mesh = "mw_basis::/vehicle/waggon/mw_basis/msh/wheel_920mm_lod0.msh",
 							name = "a2",
-							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4, 0, 0.4691959917545318603515625, 1, },
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4, 0, 0.469196, 1, },
 						},
 						{ 
 							animations = { 
@@ -65,7 +65,7 @@ return {
 							materials = { "mw_basis::/vehicle/waggon/mw_basis/mat/zugschluss_de.mtl", },
 							mesh = "mw_basis::/vehicle/waggon/mw_basis/msh/zugschluss_de_lod0.msh",
 							name = "zugschluss_vorne",
-							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -6.23470020294189453125, -1.225, 1.41, 1, },
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -6.2347, -1.225, 1.41, 1, },
 						},
 						{ 
 							animations = { 
@@ -87,7 +87,7 @@ return {
 							materials = { "mw_basis::/vehicle/waggon/mw_basis/mat/zugschluss_de.mtl", },
 							mesh = "mw_basis::/vehicle/waggon/mw_basis/msh/zugschluss_de_lod0.msh",
 							name = "zugschluss_vorne2",
-							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -6.23470020294189453125, 1.225, 1.41, 1, },
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -6.2347, 1.225, 1.41, 1, },
 						},
 						{ 
 							animations = { 
@@ -159,13 +159,13 @@ return {
 							materials = { "mw_basis::/vehicle/waggon/mw_basis/mat/dg_ba_645.mtl", },
 							mesh = "mw_basis::/vehicle/waggon/mw_basis/msh/wheel_920mm_lod1.msh",
 							name = "a1",
-							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -4, 0, 0.4691959917545318603515625, 1, },
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -4, 0, 0.469196, 1, },
 						},
 						{ 
 							materials = { "mw_basis::/vehicle/waggon/mw_basis/mat/dg_ba_645.mtl", },
 							mesh = "mw_basis::/vehicle/waggon/mw_basis/msh/wheel_920mm_lod1.msh",
 							name = "a2",
-							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4, 0, 0.4691959917545318603515625, 1, },
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4, 0, 0.469196, 1, },
 						},
 					},
 					name = "RootNode",
@@ -187,13 +187,13 @@ return {
 							materials = { "mw_basis::/vehicle/waggon/mw_basis/mat/dg_ba_645.mtl", },
 							mesh = "mw_basis::/vehicle/waggon/mw_basis/msh/wheel_920mm_lod2.msh",
 							name = "a1",
-							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -4, 0, 0.4691959917545318603515625, 1, },
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -4, 0, 0.469196, 1, },
 						},
 						{ 
 							materials = { "mw_basis::/vehicle/waggon/mw_basis/mat/dg_ba_645.mtl", },
 							mesh = "mw_basis::/vehicle/waggon/mw_basis/msh/wheel_920mm_lod2.msh",
 							name = "a2",
-							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4, 0, 0.4691959917545318603515625, 1, },
+							transf = { 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 4, 0, 0.469196, 1, },
 						},
 					},
 					name = "RootNode",
@@ -217,23 +217,24 @@ return {
 			},
 			emissions = { 
 				noise = { 
-					score = -1,
 					idle = -1,
 					power = -1,
+					score = -1,
 					speed = -1,
 				},
 				pollution = { 
-					score = -1,
 					idle = -1,
 					power = -1,
+					score = -1,
 					speed = -1,
 				},
 			},
 			landVehicle = { 
 				brakeDeceleration = 0.6,
+				curveSpeedScale = 1,
 				engines = { },
-				friction = 0.0199999995529651641845703125,
-				topSpeed = 27.77777862548828125,
+				friction = 0.02,
+				topSpeed = 27.7778,
 				weightEmpty = 12100,
 				weightMaxPayload = 27000,
 			},
@@ -241,8 +242,8 @@ return {
 				configs = { 
 					bay_1 = { 
 						cargoBay = { 
-							bbMax = { 6.2399997711181640625, 1.39999997615814208984375, 3.2000000476837158203125, },
-							bbMin = { -6.159999847412109375, -1.39999997615814208984375, 1.2000000476837158203125, },
+							bbMax = { 6.24, 1.4, 3.2, },
+							bbMin = { -6.16, -1.4, 1.2, },
 							cargoFormats = { "BIG", "SMALL", },
 							childId = "body",
 							gridSize = { 10, 2, },
@@ -251,6 +252,7 @@ return {
 						},
 					},
 				},
+				slots = { },
 			},
 			maintenance = { 
 				lifespan = 29220,
@@ -296,10 +298,11 @@ return {
 					},
 				},
 				engineTransportModes = { },
+				entrances = { },
+				filterTags = { "default", },
 				groupFileName = "menu_kbs442.mdl",
 				loadSpeed = 4,
 				transportModes = { "TRAIN", "ELECTRIC_TRAIN", },
-				filterTags = { "default", },
 			},
 		},
 		version = 2,

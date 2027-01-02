@@ -6,7 +6,7 @@ return {
 			color_blend = { 
 				fragmentProperties = {
 					{ 
-						albedoScales = { 1.12000000476837158203125, 0, },
+						albedoScales = { 1.12, 0, },
 						colors = {
 							{ 0, 0, 0, },
 							{ -1, -1, -1, },
@@ -17,12 +17,12 @@ return {
 			dirt_rust = { 
 				fragmentProperties = {
 					{ 
-						dirtColor = { 0.18039214611053466796875, 0.1262479722499847412109375, 0.069327175617218017578125, },
-						dirtOpacity = 0.3300000131130218505859375,
+						dirtColor = { 0.180392, 0.126248, 0.0693272, },
+						dirtOpacity = 0.33,
 						dirtScale = 16,
-						rustColor = { 0.47843134403228759765625, 0.229770183563232421875, 0.082552857697010040283203125, },
-						rustOpacity = 0.4600000083446502685546875,
-						rustScale = 1.67308008670806884765625,
+						rustColor = { 0.478431, 0.22977, 0.0825529, },
+						rustOpacity = 0.46,
+						rustScale = 1.67308,
 					},
 				},
 			},
